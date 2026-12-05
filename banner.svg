@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title">
+<title id="title">Iván Martínez · Portafolio de proyectos</title>
+<defs><linearGradient id="bg"><stop stop-color="#0b141f"/><stop offset="1" stop-color="#173740"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1e3c48"/></pattern></defs>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/><rect x="1" y="1" width="1198" height="298" rx="18" fill="url(#grid)" stroke="#345564"/>
+<path d="M790 218h64l48-48h122l62-62h65m-295 32h58l48-48h121m-134 126h98l42-42h62" fill="none" stroke="#71eaca" stroke-width="2" opacity=".58"/>
+<g fill="#71eaca"><circle cx="790" cy="218" r="5"/><circle cx="856" cy="140" r="5"/><circle cx="949" cy="218" r="5"/><circle cx="1151" cy="108" r="5"/></g>
+<text x="64" y="88" fill="#87e9d1" font-family="monospace" font-size="21" letter-spacing="3">PORTAFOLIO DE PROYECTOS</text>
+<text x="60" y="176" fill="#f3fbff" font-family="Segoe UI,Arial,sans-serif" font-size="76" font-weight="700">Iván Martínez</text>
+<text x="64" y="229" fill="#c0dfeb" font-family="Segoe UI,Arial,sans-serif" font-size="26">Aplicaciones web · Utilidades · RFID y NFC</text>
+</svg>
