@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="62" viewBox="0 0 690 62" role="img" aria-labelledby="title">
+<title id="title">HTML, CSS, Python, JavaScript y C</title>
+<style>
+.chip text{fill:#eff7ff;font:600 16px Segoe UI,Arial,sans-serif}
+.spark{animation:light 4s ease-in-out infinite}
+@keyframes light{0%,55%,100%{opacity:.42}22%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.spark{animation:none;opacity:1}}
+</style>
+<g class="chip" transform="translate(0 6)"><rect width="121" height="48" rx="9" fill="#172633" stroke="#385368"/><circle class="spark" cx="21" cy="24" r="5" fill="#ff956e"/><text x="37" y="30">HTML</text></g>
+<g class="chip" transform="translate(133 6)"><rect width="106" height="48" rx="9" fill="#172633" stroke="#385368"/><circle class="spark" style="animation-delay:.3s" cx="21" cy="24" r="5" fill="#bba0ff"/><text x="37" y="30">CSS</text></g>
+<g class="chip" transform="translate(251 6)"><rect width="133" height="48" rx="9" fill="#172633" stroke="#385368"/><circle class="spark" style="animation-delay:.6s" cx="21" cy="24" r="5" fill="#88c9ff"/><text x="37" y="30">Python</text></g>
+<g class="chip" transform="translate(396 6)"><rect width="165" height="48" rx="9" fill="#172633" stroke="#385368"/><circle class="spark" style="animation-delay:.9s" cx="21" cy="24" r="5" fill="#ffe478"/><text x="37" y="30">JavaScript</text></g>
+<g class="chip" transform="translate(573 6)"><rect width="92" height="48" rx="9" fill="#172633" stroke="#385368"/><circle class="spark" style="animation-delay:1.2s" cx="21" cy="24" r="5" fill="#91dbc7"/><text x="37" y="30">C</text></g>
+</svg>
